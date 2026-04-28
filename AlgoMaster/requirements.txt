@@ -1,0 +1,6 @@
+# requirements.txt
+# No external libraries needed - Pure Python 3.x
+
+# Optional for visualization:
+# matplotlib==3.7.0
+# networkx==3.0
